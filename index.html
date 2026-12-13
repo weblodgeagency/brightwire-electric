@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brightwire Electric — Electricians in Charlotte, NC</title>
+<meta name="description" content="Brightwire Electric serves Charlotte homes and businesses — panel upgrades, lighting, ceiling fans, EV chargers, rewiring, and 24/7 emergency electrical work with clear upfront prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f6f7f9;--card:#ffffff;--ink:#101828;--muted:#5b6575;--line:#dde2ea;--accent:#b77900;--accent-dark:#8f5e00;--copper:#f5b921;--dark:#101828}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:50;background:rgba(246,247,249,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:'Archivo',sans-serif;font-size:1.45rem;font-weight:800}
+  .logo svg{width:42px;height:42px;flex-shrink:0}
+  .nav-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .nav-links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:12px 26px;border-radius:6px;transition:.2s;border:2px solid var(--accent)}
+  .btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+  .btn-outline{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  .btn-outline:hover{background:var(--ink);color:#fff}
+  .btn-sm{padding:9px 20px;font-size:.9rem}
+  .hero{position:relative;border-radius:16px;overflow:hidden;margin:32px 0 56px;min-height:480px;display:flex;align-items:flex-end}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,14,24,.88),rgba(10,14,24,.15) 60%)}
+  .hero-content{position:relative;z-index:1;padding:48px;color:#fff;max-width:640px}
+  .hero-content .tag{display:inline-block;background:var(--copper);color:#101828;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:4px;margin-bottom:16px}
+  .hero-content h1{font-family:'Archivo',sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;margin-bottom:14px}
+  .hero-content p{font-size:1.05rem;opacity:.94;margin-bottom:24px}
+  .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-btns .btn-outline{color:#fff;border-color:#fff}
+  .hero-btns .btn-outline:hover{background:#fff;color:var(--ink)}
+  section{margin-bottom:64px}
+  .section-head{text-align:center;max-width:620px;margin:0 auto 36px}
+  .section-head .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .section-head h2{font-family:'Archivo',sans-serif;font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;margin-bottom:10px}
+  .section-head p{color:var(--muted)}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .about img{width:100%;border-radius:12px;object-fit:cover;height:340px}
+  .about h2{font-family:'Archivo',sans-serif;font-size:clamp(1.5rem,3vw,2rem);line-height:1.15;margin-bottom:14px}
+  .about p{color:var(--muted);margin-bottom:12px}
+  .about .facts{display:flex;gap:28px;margin-top:20px;flex-wrap:wrap}
+  .about .fact b{display:block;font-family:'Archivo',sans-serif;font-size:1.5rem;color:var(--accent)}
+  .about .fact span{font-size:.88rem;color:var(--muted)}
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .menu-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .menu-card h3{font-family:'Archivo',sans-serif;font-size:1.2rem;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--accent)}
+  .dish{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+  .dish:last-child{border-bottom:none}
+  .dish .name{font-weight:600;font-size:.95rem}
+  .dish .desc{font-size:.85rem;color:var(--muted)}
+  .dish .price{font-weight:700;color:var(--accent);white-space:nowrap}
+  .team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .member{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;text-align:center}
+  .member .initials{width:72px;height:72px;border-radius:50%;background:var(--accent);color:#fff;font-family:'Archivo',sans-serif;font-size:1.6rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .member h3{font-family:'Archivo',sans-serif;font-size:1.15rem;margin-bottom:4px}
+  .member .role{font-size:.88rem;color:var(--accent);font-weight:600;margin-bottom:8px}
+  .member p{font-size:.92rem;color:var(--muted)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .review .stars{color:var(--copper);font-size:1.1rem;letter-spacing:2px;margin-bottom:10px}
+  .review p{font-size:.95rem;color:var(--muted);margin-bottom:14px}
+  .review .who{font-weight:700;font-size:.9rem}
+  .review .who span{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .visit{background:var(--dark);color:#eef4f7;border-radius:16px;padding:48px 32px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  .visit h2{font-family:'Archivo',sans-serif;font-size:1.6rem;margin-bottom:14px}
+  .visit p{opacity:.88;margin-bottom:8px}
+  .visit a{color:#f5b921;font-weight:600}
+  .visit .hours{width:100%;border-collapse:collapse}
+  .visit .hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:.95rem}
+  .visit .hours td:last-child{text-align:right}
+  .cta{text-align:center}
+  .cta .btn{font-size:1.05rem;padding:15px 36px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;font-size:.9rem;color:var(--muted)}
+  footer a{color:var(--ink);font-weight:600}
+  @media (max-width:860px){
+    .about,.visit{grid-template-columns:1fr}
+    .menu-grid,.reviews,.team{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+    .hero{min-height:380px}
+    .hero-content{padding:32px 24px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#101828"/><path d="M27 7 13 27h9l-3 14 16-21h-10z" fill="#f5b921"/></svg>
+      Brightwire Electric
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#team">Our Team</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-sm" href="tel:+17045550213">Call (704) 555-0213</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1676630656246-3047520adfdf?q=80&w=2000&auto=format&fit=crop" alt="A Brightwire electrician wiring a light fixture in a Charlotte home">
+    <div class="hero-content">
+      <span class="tag">Electricians · Charlotte</span>
+      <h1>Power done safely. Prices quoted up front.</h1>
+      <p>Licensed electricians serving Charlotte homes and businesses since 2011 — panels, lighting, EV chargers, and full rewires, with a written price before we start and a 24/7 line for emergencies.</p>
+      <div class="hero-btns">
+        <a class="btn" href="#services">See services &amp; prices</a>
+        <a class="btn btn-outline" href="tel:+17045550213">24/7 emergency line</a>
+      </div>
+    </div>
+  </div>
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?q=80&w=1600&auto=format&fit=crop" alt="A Brightwire electrician testing circuits inside a Charlotte electrical panel">
+    <div>
+      <h2>Charlotte electricians who show up, fix it, and clean up.</h2>
+      <p>Brightwire started in 2011 with one van and a simple rule: quote the job before touching a wire, and leave the home cleaner than we found it. Today our licensed, background-checked electricians serve more than 1,400 homes and businesses across Charlotte, Matthews, and Huntersville.</p>
+      <p>Every job comes with a written upfront price, parts and labor guaranteed for two years, and permits pulled whenever the work requires them — no hourly meter running while we work, and no surprise line items on the bill.</p>
+      <div class="facts">
+        <div class="fact"><b>4.9 ★</b><span>510+ customer reviews</span></div>
+        <div class="fact"><b>1,400+</b><span>Homes served in Charlotte</span></div>
+        <div class="fact"><b>2011</b><span>Serving Charlotte since</span></div>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="section-head">
+      <span class="eyebrow">Services &amp; Prices</span>
+      <h2>Every job, priced before we start</h2>
+      <p>Clear, flat-rate pricing on every service. Free estimates on panel upgrades, rewires, and generator installs — call or stop by and we will walk your home with you.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Repairs &amp; Troubleshooting</h3>
+        <div class="dish"><div><div class="name">Electrical Troubleshooting</div><div class="desc">Dead outlets, tripping breakers &amp; flicker</div></div><div class="price">$99</div></div>
+        <div class="dish"><div><div class="name">Outlet &amp; Switch Repair</div><div class="desc">GFCI, USB &amp; smart switches</div></div><div class="price">from $120</div></div>
+        <div class="dish"><div><div class="name">Breaker Replacement</div><div class="desc">Standard, GFCI &amp; arc-fault breakers</div></div><div class="price">from $160</div></div>
+        <div class="dish"><div><div class="name">Whole-Home Safety Inspection</div><div class="desc">Panel, wiring &amp; code check</div></div><div class="price">$149</div></div>
+      </div>
+      <div class="menu-card">
+        <h3>Lighting &amp; Installs</h3>
+        <div class="dish"><div><div class="name">Ceiling Fan Installation</div><div class="desc">New fans &amp; replacements, braced boxes</div></div><div class="price">from $240</div></div>
+        <div class="dish"><div><div class="name">Recessed Lighting</div><div class="desc">LED cans, dimmers &amp; layout help</div></div><div class="price">from $180 / light</div></div>
+        <div class="dish"><div><div class="name">EV Charger Installation</div><div class="desc">Level 2 home charging, permits handled</div></div><div class="price">from $850</div></div>
+        <div class="dish"><div><div class="name">Outdoor &amp; Landscape Lighting</div><div class="desc">Porch, path &amp; security lighting</div></div><div class="price">from $320</div></div>
+      </div>
+      <div class="menu-card">
+        <h3>Panels &amp; Emergency</h3>
+        <div class="dish"><div><div class="name">Panel Upgrade — 200 Amp</div><div class="desc">New panel, labeling &amp; inspection</div></div><div class="price">from $2,400</div></div>
+        <div class="dish"><div><div class="name">24/7 Emergency Call-Out</div><div class="desc">Sparking, outages &amp; burning smells</div></div><div class="price">$175</div></div>
+        <div class="dish"><div><div class="name">Whole-Home Rewire</div><div class="desc">Older homes, permits handled</div></div><div class="price">free estimate</div></div>
+        <div class="dish"><div><div class="name">Generator Interlock Install</div><div class="desc">Safe backup power for storm season</div></div><div class="price">from $650</div></div>
+      </div>
+    </div>
+  </section>
+  <section id="team">
+    <div class="section-head">
+      <span class="eyebrow">Meet the Team</span>
+      <h2>The electricians who answer your call</h2>
+      <p>Our electricians are full-time, uniformed, and licensed — the same experienced crew at your door, not a rotating cast of subcontractors.</p>
+    </div>
+    <div class="team">
+      <div class="member"><div class="initials">DW</div><h3>Derek Walsh</h3><div class="role">Owner &amp; Master Electrician</div><p>Founded Brightwire in 2011 after fourteen years on Charlotte job sites. He still quotes every panel upgrade and rewire himself.</p></div>
+      <div class="member"><div class="initials">PR</div><h3>Priya Raman</h3><div class="role">Service Manager</div><p>Keeps every schedule running and every truck stocked. If a job ever needs rescheduling, Priya is the one who calls you first.</p></div>
+      <div class="member"><div class="initials">CJ</div><h3>Calvin Jones</h3><div class="role">Journeyman Electrician</div><p>Eleven years wiring Charlotte's older homes — knob-and-tube, fuse boxes, and the quirks of a hundred-year-old bungalow.</p></div>
+    </div>
+  </section>
+  <section id="reviews">
+    <div class="section-head">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2>Charlotte keeps us busy</h2>
+      <p>4.9 out of 5 from more than 510 neighbors across Charlotte, Matthews, and Huntersville.</p>
+    </div>
+    <div class="reviews">
+      <div class="review"><div class="stars">★★★★★</div><p>"Half our house lost power on a Sunday night and they were here within the hour. Found the failed breaker, replaced it, and the price was exactly what they quoted on the phone."</p><div class="who">Angela M.<span>Plaza Midwood · Google review</span></div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"They installed our EV charger and recessed lights in one visit. Clean work, no mess left behind, and they handled the permit. Fair price and honest people."</p><div class="who">Brian &amp; Sofia T.<span>Matthews · Google review</span></div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Two other electricians told us the whole house needed rewiring. Derek traced the fault in thirty minutes and fixed it for a fraction of the price. We will not call anyone else."</p><div class="who">Marcus H.<span>Dilworth · Google review</span></div></div>
+    </div>
+  </section>
+  <section class="visit" id="visit">
+    <div>
+      <h2>Come by the shop</h2>
+      <p>2418 South Boulevard<br>Charlotte, NC 28203</p>
+      <p><a href="tel:+17045550213">(704) 555-0213</a></p>
+      <p>Free estimates on panel upgrades, rewires, and generator installs. Call ahead and we will walk your home with you — usually within two business days.</p>
+    </div>
+    <div>
+      <table class="hours">
+        <tr><td>Monday – Friday</td><td>7:00 AM – 6:00 PM</td></tr>
+        <tr><td>Saturday</td><td>8:00 AM – 2:00 PM</td></tr>
+        <tr><td>Sunday</td><td>Emergency calls only</td></tr>
+      </table>
+    </div>
+  </section>
+  <section class="cta"><a class="btn" href="tel:+17045550213">Call an electrician — (704) 555-0213</a></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>© 2026 Brightwire Electric · Charlotte, NC</p>
+    <p>Website designed &amp; built by <a href="https://weblodge.agency" target="_blank" rel="noopener">Weblodge Agency</a></p>
+  </div>
+</footer>
+</body>
+</html>
